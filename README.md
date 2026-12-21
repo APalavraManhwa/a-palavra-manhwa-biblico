@@ -4,8 +4,8 @@
 
 Gênesis em manhwa de sistema, sem perder a fidedignidade ao texto bíblico.
 Neste repositório está o site oficial de leitura: **Arco 0 — Os Sete Dias**
-(7 episódios, 0.1 «Haja Luz» ao 0.7 «O Descanso») e o início do
-**Arco 1 — Éden** (1.1 «A Única Regra», 1.2 «O Jardim», 1.3 «Foi Assim Que Deus Disse?» e 1.4 «A Queda»).
+(7 episódios, 0.1 «Haja Luz» ao 0.7 «O Descanso») e o
+**Arco 1 — Éden** completo (1.1 «A Única Regra» ao 1.5 «A Primeira Promessa»).
 
 ## Ler online
 
